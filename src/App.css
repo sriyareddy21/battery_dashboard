@@ -1,0 +1,132 @@
+/* GLOBAL RESET */
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background-color: #f5f7fb;
+}
+
+/* CONTAINER */
+.container {
+  padding: 30px;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* LIGHT THEME */
+.light {
+  background-color: #f5f7fb;
+  color: #1f2937;
+}
+
+/* DARK THEME */
+.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* HEADER */
+h1 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 40px;
+  letter-spacing: 0.5px;
+}
+
+/* THEME BUTTON */
+.theme-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+.theme-btn:hover {
+  opacity: 0.9;
+}
+
+/* GRID LAYOUT */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+/* STATUS CARD */
+.status-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.status-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* DARK MODE CARD */
+.dark .status-card {
+  background: #1e293b;
+  box-shadow: none;
+}
+
+/* CARD TITLE */
+.status-card h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.dark .status-card h3 {
+  color: #94a3b8;
+}
+
+/* CARD VALUE */
+.status-card p {
+  font-size: 26px;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* ALERT STYLE */
+.alert-card {
+  border: 2px solid #ef4444;
+  background-color: #fee2e2;
+}
+
+.dark .alert-card {
+  background-color: #7f1d1d;
+}
+
+.alert-text {
+  color: #ef4444;
+}
+
+/* CHART SECTION */
+.chart-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 40px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+.dark .chart-container {
+  background: #1e293b;
+}
+
+/* CHART TITLE */
+.chart-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
