@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/battery_dashboard/static/css/main.3860c289.css",
+    "main.js": "/battery_dashboard/static/js/main.798b6da1.js",
+    "static/js/453.20400f70.chunk.js": "/battery_dashboard/static/js/453.20400f70.chunk.js",
+    "index.html": "/battery_dashboard/index.html",
+    "main.3860c289.css.map": "/battery_dashboard/static/css/main.3860c289.css.map",
+    "main.798b6da1.js.map": "/battery_dashboard/static/js/main.798b6da1.js.map",
+    "453.20400f70.chunk.js.map": "/battery_dashboard/static/js/453.20400f70.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3860c289.css",
+    "static/js/main.798b6da1.js"
+  ]
+}
